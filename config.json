@@ -1,0 +1,382 @@
+{
+    "rules": {
+        "session_overlap": {
+            "active": true,
+            "weight": null
+        },
+        "room_conflict": {
+            "active": true,
+            "weight": null
+        },
+        "professor_availability": {
+            "active": true,
+            "weight": null
+        },
+        "minimize_student_gaps": {
+            "active": true,
+            "weight": 10
+        },
+        "professor_preferences": {
+            "active": true,
+            "weight": 5
+        }
+    },
+    "classes": [
+        {
+            "class_name": "LSI1",
+            "grade": 1,
+            "speciality": "CS",
+            "groups": [
+                {
+                    "group_name": "A",
+                    "td_groups": [
+                        {
+                            "td_name": "TUT1",
+                            "tp_groups": [
+                                {
+                                    "tp_name": "LAB1"
+                                },
+                                {
+                                    "tp_name": "LAB2"
+                                }
+                            ]
+                        },
+                        {
+                            "td_name": "TUT2",
+                            "tp_groups": [
+                                {
+                                    "tp_name": "LAB1"
+                                },
+                                {
+                                    "tp_name": "LAB2"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "rooms": [
+        {
+            "id": "Hall A",
+            "type": "LECTURE_HALL",
+            "capacity": 300,
+            "features": []
+        },
+        {
+            "id": "Hall B",
+            "type": "LECTURE_HALL",
+            "capacity": 300,
+            "features": []
+        },
+        {
+            "id": "Classroom 101",
+            "type": "TUTORIAL_ROOM",
+            "capacity": 40,
+            "features": []
+        },
+        {
+            "id": "Classroom 102",
+            "type": "TUTORIAL_ROOM",
+            "capacity": 40,
+            "features": []
+        },
+        {
+            "id": "Classroom 103",
+            "type": "TUTORIAL_ROOM",
+            "capacity": 40,
+            "features": []
+        },
+        {
+            "id": "Classroom 104",
+            "type": "TUTORIAL_ROOM",
+            "capacity": 40,
+            "features": []
+        },
+        {
+            "id": "Lab 01",
+            "type": "LAB",
+            "capacity": 25,
+            "features": [
+                "computers"
+            ]
+        },
+        {
+            "id": "Lab 02",
+            "type": "LAB",
+            "capacity": 25,
+            "features": [
+                "computers"
+            ]
+        },
+        {
+            "id": "Lab 03",
+            "type": "LAB",
+            "capacity": 25,
+            "features": [
+                "computers"
+            ]
+        },
+        {
+            "id": "Lab 04",
+            "type": "LAB",
+            "capacity": 25,
+            "features": [
+                "computers"
+            ]
+        }
+    ],
+    "professors": [
+        {
+            "id": "P_Math",
+            "name": "Prof. Euler",
+            "available_slots": [],
+            "subject_levels": [
+                {
+                    "subject": "Algebra",
+                    "grade": 1,
+                    "speciality": "CS"
+                }
+            ]
+        },
+        {
+            "id": "P_Phys",
+            "name": "Prof. Newton",
+            "available_slots": [],
+            "subject_levels": [
+                {
+                    "subject": "Mechanics",
+                    "grade": 1,
+                    "speciality": "CS"
+                }
+            ]
+        },
+        {
+            "id": "P_Algo",
+            "name": "Prof. Knuth",
+            "available_slots": [],
+            "subject_levels": [
+                {
+                    "subject": "Algorithms",
+                    "grade": 1,
+                    "speciality": "CS"
+                }
+            ]
+        },
+        {
+            "id": "P_Web",
+            "name": "Prof. Berners-Lee",
+            "available_slots": [],
+            "subject_levels": [
+                {
+                    "subject": "Web Dev",
+                    "grade": 1,
+                    "speciality": "CS"
+                }
+            ]
+        },
+        {
+            "id": "P_C",
+            "name": "Prof. Ritchie",
+            "available_slots": [],
+            "subject_levels": [
+                {
+                    "subject": "C Programming",
+                    "grade": 1,
+                    "speciality": "CS"
+                }
+            ]
+        }
+    ],
+    "sessions": [
+        {
+            "id": "ALGEBRA_LEC",
+            "subject": "Algebra",
+            "type": "LECTURE",
+            "room_type": "LECTURE_HALL",
+            "professor_id": "P_Math",
+            "group": "LSI1.A",
+            "week_pattern": "WEEKLY",
+            "priority": 3
+        },
+        {
+            "id": "ALGEBRA_TUT1",
+            "subject": "Algebra",
+            "type": "TUTORIAL",
+            "room_type": "TUTORIAL_ROOM",
+            "professor_id": "P_Math",
+            "group": "LSI1.A.TUT1",
+            "week_pattern": "WEEKLY",
+            "priority": 1
+        },
+        {
+            "id": "ALGEBRA_TUT2",
+            "subject": "Algebra",
+            "type": "TUTORIAL",
+            "room_type": "TUTORIAL_ROOM",
+            "professor_id": "P_Math",
+            "group": "LSI1.A.TUT2",
+            "week_pattern": "WEEKLY",
+            "priority": 1
+        },
+        {
+            "id": "MECH_LEC",
+            "subject": "Mechanics",
+            "type": "LECTURE",
+            "room_type": "LECTURE_HALL",
+            "professor_id": "P_Phys",
+            "group": "LSI1.A",
+            "week_pattern": "WEEKLY",
+            "priority": 3
+        },
+        {
+            "id": "MECH_TUT1",
+            "subject": "Mechanics",
+            "type": "TUTORIAL",
+            "room_type": "TUTORIAL_ROOM",
+            "professor_id": "P_Phys",
+            "group": "LSI1.A.TUT1",
+            "week_pattern": "WEEKLY",
+            "priority": 1
+        },
+        {
+            "id": "MECH_TUT2",
+            "subject": "Mechanics",
+            "type": "TUTORIAL",
+            "room_type": "TUTORIAL_ROOM",
+            "professor_id": "P_Phys",
+            "group": "LSI1.A.TUT2",
+            "week_pattern": "WEEKLY",
+            "priority": 1
+        },
+        {
+            "id": "ALGO_LEC",
+            "subject": "Algorithms",
+            "type": "LECTURE",
+            "room_type": "LECTURE_HALL",
+            "professor_id": "P_Algo",
+            "group": "LSI1.A",
+            "week_pattern": "WEEKLY",
+            "priority": 3
+        },
+        {
+            "id": "ALGO_TUT1",
+            "subject": "Algorithms",
+            "type": "TUTORIAL",
+            "room_type": "TUTORIAL_ROOM",
+            "professor_id": "P_Algo",
+            "group": "LSI1.A.TUT1",
+            "week_pattern": "WEEKLY",
+            "priority": 1
+        },
+        {
+            "id": "ALGO_TUT2",
+            "subject": "Algorithms",
+            "type": "TUTORIAL",
+            "room_type": "TUTORIAL_ROOM",
+            "professor_id": "P_Algo",
+            "group": "LSI1.A.TUT2",
+            "week_pattern": "WEEKLY",
+            "priority": 1
+        },
+        {
+            "id": "ALGO_LAB1",
+            "subject": "Algorithms",
+            "type": "LAB",
+            "room_type": "LAB",
+            "professor_id": "P_Algo",
+            "group": "LSI1.A.TUT1.LAB1",
+            "week_pattern": "WEEKLY",
+            "priority": 2,
+            "required_features": [
+                "computers"
+            ]
+        },
+        {
+            "id": "ALGO_LAB2",
+            "subject": "Algorithms",
+            "type": "LAB",
+            "room_type": "LAB",
+            "professor_id": "P_Algo",
+            "group": "LSI1.A.TUT1.LAB2",
+            "week_pattern": "WEEKLY",
+            "priority": 2,
+            "required_features": [
+                "computers"
+            ]
+        },
+        {
+            "id": "WEB_LEC",
+            "subject": "Web Dev",
+            "type": "LECTURE",
+            "room_type": "LECTURE_HALL",
+            "professor_id": "P_Web",
+            "group": "LSI1.A",
+            "week_pattern": "WEEKLY",
+            "priority": 3
+        },
+        {
+            "id": "WEB_LAB1",
+            "subject": "Web Dev",
+            "type": "LAB",
+            "room_type": "LAB",
+            "professor_id": "P_Web",
+            "group": "LSI1.A.TUT1.LAB1",
+            "week_pattern": "WEEKLY",
+            "priority": 2,
+            "required_features": [
+                "computers"
+            ]
+        },
+        {
+            "id": "WEB_LAB2",
+            "subject": "Web Dev",
+            "type": "LAB",
+            "room_type": "LAB",
+            "professor_id": "P_Web",
+            "group": "LSI1.A.TUT1.LAB2",
+            "week_pattern": "WEEKLY",
+            "priority": 2,
+            "required_features": [
+                "computers"
+            ]
+        },
+        {
+            "id": "C_LEC",
+            "subject": "C Programming",
+            "type": "LECTURE",
+            "room_type": "LECTURE_HALL",
+            "professor_id": "P_C",
+            "group": "LSI1.A",
+            "week_pattern": "WEEKLY",
+            "priority": 3
+        },
+        {
+            "id": "C_LAB1",
+            "subject": "C Programming",
+            "type": "LAB",
+            "room_type": "LAB",
+            "professor_id": "P_C",
+            "group": "LSI1.A.TUT1.LAB1",
+            "week_pattern": "WEEKLY",
+            "priority": 2,
+            "required_features": [
+                "computers"
+            ]
+        },
+        {
+            "id": "C_LAB2",
+            "subject": "C Programming",
+            "type": "LAB",
+            "room_type": "LAB",
+            "professor_id": "P_C",
+            "group": "LSI1.A.TUT1.LAB2",
+            "week_pattern": "WEEKLY",
+            "priority": 2,
+            "required_features": [
+                "computers"
+            ]
+        }
+    ]
+}
