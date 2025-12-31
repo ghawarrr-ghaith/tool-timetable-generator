@@ -1,0 +1,87 @@
+{
+  "ALGEBRA_LEC": {
+    "day": 4,
+    "time": "14:30",
+    "room": "Hall A"
+  },
+  "ALGEBRA_TUT1": {
+    "day": 0,
+    "time": "16:30",
+    "room": "Classroom 101"
+  },
+  "ALGEBRA_TUT2": {
+    "day": 1,
+    "time": "16:30",
+    "room": "Classroom 101"
+  },
+  "MECH_LEC": {
+    "day": 0,
+    "time": "09:30",
+    "room": "Hall B"
+  },
+  "MECH_TUT1": {
+    "day": 1,
+    "time": "10:30",
+    "room": "Classroom 101"
+  },
+  "MECH_TUT2": {
+    "day": 0,
+    "time": "10:30",
+    "room": "Classroom 101"
+  },
+  "ALGO_LEC": {
+    "day": 1,
+    "time": "09:30",
+    "room": "Hall B"
+  },
+  "ALGO_TUT1": {
+    "day": 0,
+    "time": "15:30",
+    "room": "Classroom 104"
+  },
+  "ALGO_TUT2": {
+    "day": 1,
+    "time": "15:30",
+    "room": "Classroom 104"
+  },
+  "ALGO_LAB1": {
+    "day": 2,
+    "time": "16:30",
+    "room": "Lab 01"
+  },
+  "ALGO_LAB2": {
+    "day": 4,
+    "time": "16:30",
+    "room": "Lab 01"
+  },
+  "WEB_LEC": {
+    "day": 1,
+    "time": "08:30",
+    "room": "Hall B"
+  },
+  "WEB_LAB1": {
+    "day": 0,
+    "time": "08:30",
+    "room": "Lab 01"
+  },
+  "WEB_LAB2": {
+    "day": 0,
+    "time": "10:30",
+    "room": "Lab 02"
+  },
+  "C_LEC": {
+    "day": 4,
+    "time": "13:30",
+    "room": "Hall B"
+  },
+  "C_LAB1": {
+    "day": 2,
+    "time": "15:30",
+    "room": "Lab 04"
+  },
+  "C_LAB2": {
+    "day": 4,
+    "time": "15:30",
+    "room": "Lab 04"
+  }
+}

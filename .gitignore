@@ -13,3 +13,5 @@ ENV/
 !package.json
 !README.md
 !requirements.txt
+!schedule.html
+!schedule_output.json
